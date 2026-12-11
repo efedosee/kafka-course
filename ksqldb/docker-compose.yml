@@ -136,7 +136,6 @@ services:
 
   postgres:
     image: postgres:17-alpine
-    hostname: postgres
     restart: on-failure
     ports:
       - 5432:5432
